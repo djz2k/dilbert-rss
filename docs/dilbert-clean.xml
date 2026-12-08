@@ -5,8 +5,18 @@
     <link>https://djz2k.github.io/dilbert-rss/dilbert-clean.xml</link>
     <description>A daily classic Dilbert comic strip</description>
     <language>en-us</language>
-    <pubDate>Sun, 06 Dec 2026 21:36:37 +0000</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 21:36:37 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 03:18:58 +0000</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:18:58 +0000</lastBuildDate>
+    <item>
+      <title>Dilbert for 2026-12-08</title>
+      <link>https://djz2k.github.io/dilbert-rss/dilbert-2026-12-08.html</link>
+      <guid isPermaLink="true">https://djz2k.github.io/dilbert-rss/dilbert-2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 03:18:58 +0000</pubDate>
+      <description>&lt;img src="https://djz2k.github.io/dilbert-rss/images/2026-12-08.jpg" alt="Dilbert comic for 2026-12-08" /&gt;&lt;p&gt;View today's Dilbert comic.&lt;/p&gt;</description>
+      <enclosure url="https://djz2k.github.io/dilbert-rss/images/2026-12-08.jpg" type="image/jpeg" length="143813" />
+      <media:content url="https://djz2k.github.io/dilbert-rss/images/2026-12-08.jpg" type="image/jpeg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://djz2k.github.io/dilbert-rss/images/2026-12-08.jpg" />
+    </item>
     <item>
       <title>Dilbert for 2026-12-06</title>
       <link>https://djz2k.github.io/dilbert-rss/dilbert-2026-12-06.html</link>
@@ -496,16 +506,6 @@
       <enclosure url="https://djz2k.github.io/dilbert-rss/images/2026-10-17.jpg" type="image/jpeg" length="162415" />
       <media:content url="https://djz2k.github.io/dilbert-rss/images/2026-10-17.jpg" type="image/jpeg" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://djz2k.github.io/dilbert-rss/images/2026-10-17.jpg" />
-    </item>
-    <item>
-      <title>Dilbert for 2026-10-16</title>
-      <link>https://djz2k.github.io/dilbert-rss/dilbert-2026-10-16.html</link>
-      <guid isPermaLink="true">https://djz2k.github.io/dilbert-rss/dilbert-2026-10-16.html</guid>
-      <pubDate>Fri, 16 Oct 2026 17:45:54 +0000</pubDate>
-      <description>&lt;img src="https://djz2k.github.io/dilbert-rss/images/2026-10-16.jpg" alt="Dilbert comic for 2026-10-16" /&gt;&lt;p&gt;View today's Dilbert comic.&lt;/p&gt;</description>
-      <enclosure url="https://djz2k.github.io/dilbert-rss/images/2026-10-16.jpg" type="image/jpeg" length="113937" />
-      <media:content url="https://djz2k.github.io/dilbert-rss/images/2026-10-16.jpg" type="image/jpeg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://djz2k.github.io/dilbert-rss/images/2026-10-16.jpg" />
     </item>
   </channel>
 </rss>
